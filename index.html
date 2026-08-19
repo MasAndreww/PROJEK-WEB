@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cosmos Ngawi Turbo - Toko Kipas Angin Impian</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0052cc',
+                            light: '#e6f0ff',
+                            dark: '#003380'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <!-- Header / Navbar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="text-3xl">🌀</span>
+                <span class="text-2xl font-black tracking-wider text-brand-blue uppercase">COSMOS NGAWI TURBO</span>
+            </div>
+            <nav class="hidden md:flex space-x-6 font-semibold">
+                <a href="#lobby" class="hover:text-brand-blue transition">Lobby</a>
+                <a href="#produk" class="hover:text-brand-blue transition">Katalog Kipas</a>
+                <a href="#keunggulan" class="hover:text-brand-blue transition">Keunggulan</a>
+            </nav>
+            <button class="bg-brand-blue text-white px-5 py-2 rounded-full font-bold hover:bg-brand-dark transition shadow-lg">
+                Hubungi Kami
+            </button>
+        </div>
+    </header>
+
+    <!-- Lobby / Hero Section -->
+    <section id="lobby" class="relative bg-gradient-to-r from-blue-600 via-brand-blue to-indigo-800 text-white py-24 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <span class="bg-yellow-400 text-gray-900 font-black text-xs md:text-sm uppercase px-4 py-1.5 rounded-full inline-block mb-4 shadow">
+                Official Web Store
+            </span>
+            <!-- Pesan Utama Lobby -->
+            <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6 tracking-wide drop-shadow-md">
+                "ketik 1 aku nak cosmos ngawi turbo😋"
+            </h1>
+            <p class="text-lg md:text-xl text-blue-100 max-w-2xl mx-auto mb-8">
+                Solusi angin kencang anti gerah khas Ngawi. Pilihan lengkap kipas angin berdiri (stand fan) dan dinding (wall fan) berteknologi Turbo!
+            </p>
+            <div class="flex justify-center gap-4">
+                <a href="#produk" class="bg-yellow-400 text-gray-900 font-extrabold px-8 py-3.5 rounded-xl hover:bg-yellow-300 transition shadow-lg transform hover:-translate-y-1">
+                    Beli Kipas Sekarang 🚀
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Produk -->
+    <section id="produk" class="max-w-7xl mx-auto px-4 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">Katalog Produk Cosmos Ngawi Turbo</h2>
+            <p class="text-gray-600 mt-2">Pilih kategori kipas angin sesuai kebutuhan ruangan Anda</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <!-- Produk 1: Kipas Berdiri Premium -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition border border-gray-100 flex flex-col">
+                <div class="bg-gray-100 h-48 flex items-center justify-center text-6xl">
+                    💨
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-brand-blue bg-brand-light px-2.5 py-1 rounded-md uppercase">Kipas Berdiri</span>
+                        <h3 class="text-lg font-bold mt-2 text-gray-900">Cosmos Stand Fan 16-SDB Turbo</h3>
+                        <p class="text-gray-500 text-sm mt-1">Hembusan angin ekstra kencang, tinggi dapat diatur sesuai kebutuhan.</p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                        <span class="text-xl font-black text-brand-blue">Rp 325.000</span>
+                        <button class="bg-brand-blue text-white text-sm px-4 py-2 rounded-lg font-bold hover:bg-brand-dark transition">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 2: Kipas Berdiri Standard -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition border border-gray-100 flex flex-col">
+                <div class="bg-gray-100 h-48 flex items-center justify-center text-6xl">
+                    🌬️
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-brand-blue bg-brand-light px-2.5 py-1 rounded-md uppercase">Kipas Berdiri</span>
+                        <h3 class="text-lg font-bold mt-2 text-gray-900">Cosmos Stand Fan 16-X21 Ngawi Edition</h3>
+                        <p class="text-gray-500 text-sm mt-1">Hemat listrik, tidak bising, cocok untuk ruang tamu dan kamar tidur.</p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                        <span class="text-xl font-black text-brand-blue">Rp 285.000</span>
+                        <button class="bg-brand-blue text-white text-sm px-4 py-2 rounded-lg font-bold hover:bg-brand-dark transition">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 3: Kipas Dinding Premium -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition border border-gray-100 flex flex-col">
+                <div class="bg-gray-100 h-48 flex items-center justify-center text-6xl">
+                    🌀
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-md uppercase">Kipas Dinding</span>
+                        <h3 class="text-lg font-bold mt-2 text-gray-900">Cosmos Wall Fan 16-WFW Turbo Speed</h3>
+                        <p class="text-gray-500 text-sm mt-1">Ditempel di dinding, hemat tempat dengan tali penarik kecepatan ganda.</p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                        <span class="text-xl font-black text-brand-blue">Rp 310.000</span>
+                        <button class="bg-brand-blue text-white text-sm px-4 py-2 rounded-lg font-bold hover:bg-brand-dark transition">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Produk 4: Kipas Dinding Standard -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition border border-gray-100 flex flex-col">
+                <div class="bg-gray-100 h-48 flex items-center justify-center text-6xl">
+                    ⚡
+                </div>
+                <div class="p-5 flex-1 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-md uppercase">Kipas Dinding</span>
+                        <h3 class="text-lg font-bold mt-2 text-gray-900">Cosmos Wall Fan 12-WFC Minimalis</h3>
+                        <p class="text-gray-500 text-sm mt-1">Ukuran ringkas 12 inci, pas untuk kamar minimalis atau toko kecil.</p>
+                    </div>
+                    <div class="mt-4 pt-4 border-t border-gray-100 flex items-center justify-between">
+                        <span class="text-xl font-black text-brand-blue">Rp 245.000</span>
+                        <button class="bg-brand-blue text-white text-sm px-4 py-2 rounded-lg font-bold hover:bg-brand-dark transition">
+                            Beli
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Keunggulan Section -->
+    <section id="keunggulan" class="bg-brand-light py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-gray-900">Mengapa Harus Cosmos Ngawi Turbo?</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">🚀</div>
+                    <h3 class="font-bold text-lg mb-2">Angin Super Turbo</h3>
+                    <p class="text-gray-600 text-sm">Motor kuat dan tahan lama, menghasilkan sejuk maksimal hingga sudut ruangan.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">🛡️</div>
+                    <h3 class="font-bold text-lg mb-2">Garansi Resmi</h3>
+                    <p class="text-gray-600 text-sm">Semua unit bergaransi motor resmi Cosmos, terjamin aman dan original.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm text-center">
+                    <div class="text-4xl mb-4">📦</div>
+                    <h3 class="font-bold text-lg mb-2">Pengiriman Cepat</h3>
+                    <p class="text-gray-600 text-sm">Siap kirim ke area Ngawi dan sekitarnya dengan packing aman ekstra bubble wrap.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="font-bold text-lg mb-2">Cosmos Ngawi Turbo</p>
+            <p class="text-gray-400 text-sm mb-4">"ketik 1 aku nak cosmos ngawi turbo😋"</p>
+            <p class="text-gray-500 text-xs">&copy; 2026 Cosmos Ngawi Turbo. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
